@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prevodjenje, pisanje tekstova,brzi online zadaci.">
+  <meta name="keywords" content="prevodjenje, pisanje tekstova, engleski, bosanski, online usluge">
+  <title>Online Usluge</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #4a90e2;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+    header p {
+      margin: 5px 0 0;
+      font-size: 1.1em;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .service {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s;
+    }
+    .service:hover {
+      transform: translateY(-5px);
+    }
+    .service h3 {
+      margin-bottom: 15px;
+    }
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin: 40px 0;
+    }
+    .buttons button {
+      padding: 15px 25px;
+      font-size: 1em;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .exodus {
+      background: #ff9900;
+      color: white;
+    }
+    .exodus:hover {
+      background: #e68a00;
+    }
+    .contact {
+      background: #4a90e2;
+      color: white;
+    }
+    .contact:hover {
+      background: #357ABD;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #333;
+      color: white;
+    }
+    .contact-info {
+      display: none;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Online Usluge</h1>
+  <p>Prevodjenje, pisanje tekstova i više – brzo i povoljno</p>
+</header>
+
+<section class="services">
+  <div class="service">
+    <h3>Prevodjenje</h3>
+    <p>BHS ↔ Engleski, brzo i kvalitetno.</p>
+  </div>
+  <div class="service">
+    <h3>Pravljenje malih web-sajtova</h3>
+    <p>Za sve potrebe...</p>
+  </div>
+  <div class="service">
+    <h3>Tekstovi</h3>
+    <p>Pravljenje tekstsa po potrebi.</p>
+  </div>
+  <div class="service">
+    <h3>Uređivanje tekstova</h3>
+    <p>Korektura, lektura, prilagođavanje sadržaja.</p>
+  </div>
+  <div class="service">
+    <h3>Mini projekti</h3>
+    <p>Mali online zadaci i kratki članci.</p>
+  </div>
+  <div class="service">
+    <h3>Kreativno pisanje</h3>
+    <p>Priče i edukativni tekstovi.</p>
+  </div>
+</section>
+
+<div class="buttons">
+  <button class="exodus" onclick="window.open('bc1q3f9r4cjsh05tg459sfsrekhc9780ttjvfqzwcr', '_blank')">Exodus</button>
+  <button class="contact" onclick="showContact()">Kontakt</button>
+</div>
+
+<div class="contact-info" id="contactInfo">
+  Email: amar.hajdarevic@gmail.com <br>
+  Instagram: @photo_tuzla <br>
+  
+</div>
+
+<footer>
+  &copy; 2025 Online Usluge
+</footer>
+
+<script>
+  function showContact() {
+    const info = document.getElementById('contactInfo');
+    if(info.style.display === 'none') {
+      info.style.display = 'block';
+    } else {
+      info.style.display = 'none';
+    }
+  }
+</script>
+
+</body>
+</html>
